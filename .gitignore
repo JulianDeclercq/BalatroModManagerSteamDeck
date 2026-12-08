@@ -1,0 +1,11 @@
+.idea/
+.vs/
+bin/
+obj/
+publish/
+*.sln.DotSettings.user
+art/out-*/
+art/src-balatro/
+# Real Steam config files contain keys and tokens: never commit them
+*.vdf
+!BalatroModManagerSteamDeck.Tests/Fixtures/*.vdf

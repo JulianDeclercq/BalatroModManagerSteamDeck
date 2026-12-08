@@ -1,0 +1,35 @@
+"InstallConfigStore"
+{
+	"Software"
+	{
+		"Valve"
+		{
+			"Steam"
+			{
+				"AutoUpdateWindowEnabled"		"0"
+				"CompatToolMapping"
+				{
+					"0"
+					{
+						"name"		"proton_experimental"
+						"config"		""
+						"priority"		"75"
+					}
+					"2233117819"
+					{
+						"name"		"proton_9"
+						"config"		""
+						"priority"		"250"
+					}
+					"3921648026"
+					{
+						"name"		"proton_9"
+						"config"		""
+						"priority"		"250"
+					}
+				}
+				"ShaderCacheSize"		"0"
+			}
+		}
+	}
+}

@@ -1,0 +1,45 @@
+"UserLocalConfigStore"
+{
+	"Broadcast"
+	{
+		"Permissions"		"0"
+	}
+	"Software"
+	{
+		"Valve"
+		{
+			"Steam"
+			{
+				"SteamDefaultDialog"		"#app_games"
+				"apps"
+				{
+					"440"
+					{
+						"LastPlayed"		"1600000000"
+						"LaunchOptions"		"-novid -console"
+					}
+					"2379780"
+					{
+						"LastPlayed"		"1700000000"
+						"Playtime"		"1234"
+						"cloud"
+						{
+							"last_sync_state"		"synchronized"
+						}
+						"autocloud"
+						{
+							"lastlaunch"		"1700000000"
+							"lastexit"		"1700000100"
+						}
+						"BadgeData"		"say \"hi\" \\ there"
+					}
+				}
+				"FavoriteServers"		""
+			}
+		}
+	}
+	"friends"
+	{
+		"PersonaName"		"Synthetic User"
+	}
+}
